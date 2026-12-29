@@ -117,8 +117,6 @@ Please cite the paper and the archived version of this repository (`CITATION.cff
 - Paper: Rowe, F., Martínez, F. and Cabrera, C. Trapped or sheltering? Weather-related disasters temporarily increase immobility. [Journal and DOI to be added]
 - Repository: https://github.com/fcorowe/disaster-immobility; archived version: https://doi.org/10.5281/zenodo.25746333
 
-The DOI of the archived version resolves once the Zenodo record is published.
-
 ## Contact
 
 Francisco Rowe, Geographic Data Science Lab, University of Liverpool (fcorowe@liverpool.ac.uk).

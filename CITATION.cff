@@ -14,8 +14,8 @@ authors:
     given-names: Carmen
     affiliation: "Geographic Data Science Lab, University of Liverpool, Liverpool, UK"
 license: MIT
-# Placeholders, to be completed on publication:
-#   version, date-released
+version: 1.0.0
+date-released: 2026-12-29
 doi: 10.5281/zenodo.25746333
 repository-code: "https://github.com/fcorowe/disaster-immobility"
 preferred-citation:
