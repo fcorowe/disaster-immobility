@@ -1,0 +1,3 @@
+design,draws,pairs_p25,pairs_median,pairs_p75,pairs_at_most_duan,median_p,n_p_ge_05,share_p_ge_05,n_p_ge_duan,share_p_ge_duan,home_up_and_10_100_down
+22 countries,10000,438,801,1211,0.2352,0.15465,7159,0.7159,4170,0.417,0.9614
+22 countries and 420 pairs,10000,420,420,420,1,0.124,6687,0.6687,3891,0.3891,0.9262

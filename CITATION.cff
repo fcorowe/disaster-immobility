@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper and the archived version of the repository."
+title: "Replication code and aggregated data for: Trapped or sheltering? Weather-related disasters temporarily increase immobility"
+type: software
+authors:
+  - family-names: Rowe
+    given-names: Francisco
+    affiliation: "Geographic Data Science Lab, University of Liverpool, Liverpool, UK"
+    email: fcorowe@liverpool.ac.uk
+  - family-names: Martínez
+    given-names: Francisco
+    affiliation: "Geographic Data Science Lab, University of Liverpool, Liverpool, UK; Laboratorio de Estudios Territoriales y Sociales (LETS), Facultad de Economía y Negocios, Universidad Andrés Bello, Santiago, Chile"
+  - family-names: Cabrera
+    given-names: Carmen
+    affiliation: "Geographic Data Science Lab, University of Liverpool, Liverpool, UK"
+license: MIT
+# Placeholders, to be completed on publication:
+#   version, date-released
+doi: 10.5281/zenodo.25746333
+repository-code: "https://github.com/fcorowe/disaster-immobility"
+preferred-citation:
+  type: article
+  title: "Trapped or sheltering? Weather-related disasters temporarily increase immobility"
+  authors:
+    - family-names: Rowe
+      given-names: Francisco
+    - family-names: Martínez
+      given-names: Francisco
+    - family-names: Cabrera
+      given-names: Carmen
+  year: 2026
+  notes: "Journal and DOI to be added on publication."

@@ -1,0 +1,16 @@
+# Outputs, caches and local settings
+output/
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+renv/
+.Rprofile
+
+# Restricted or licensed data must never be committed
+gadm36_*
+*.gpkg
+*.parquet
+data/input/*
+!data/input/README.md

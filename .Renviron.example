@@ -1,0 +1,11 @@
+# Copy the lines you need to ~/.Renviron (or to .Renviron in this folder, which git ignores) and restart R.
+# run-figures.R and run-synthetic.R work without any of them.
+
+# Fig. 1, panel a: folder with the GADM 3.6 files gadm36_<ISO3>_<level>_sf.rds (docs/data-access.md)
+# DD_GADM_DIR=/path/to/gadm36
+
+# Full pipeline only: folder with the restricted data (layout in docs/data-access.md)
+# DD_DATA_ROOT=/path/to/data
+
+# Full pipeline only: local folder for temporary files and caches (at least 20 GB free)
+# DD_SCRATCH=/path/to/scratch

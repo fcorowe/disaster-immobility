@@ -1,0 +1,5 @@
+item,value
+mode,real
+wcr_replications,9999
+lee_bootstrap,999
+seed,54000

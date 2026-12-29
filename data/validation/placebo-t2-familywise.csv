@@ -1,0 +1,9 @@
+tier,setting,draws,holm_familywise_wcr,passes_size_criterion
+2a,main,1000,0.041 [0.030-0.055],TRUE
+2a,treated masks,1000,0.048 [0.036-0.063],TRUE
+2a,without PHL,1000,0.045 [0.034-0.060],TRUE
+2a,without USA,1000,0.046 [0.035-0.061],TRUE
+2a,storm-linked countries resampled together,1000,0.046 [0.035-0.061],TRUE
+2a,"storm-linked, 9,999 random Rademacher draws",1000,0.047 [0.036-0.062],TRUE
+2b,main,1000,0.055 [0.042-0.071],TRUE
+2b,treated masks,1000,0.056 [0.043-0.072],TRUE

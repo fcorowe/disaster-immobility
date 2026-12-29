@@ -1,0 +1,5 @@
+check,group,band,est,lo,hi,p_joint,n_pairs,n_records,G,note
+2,"Duan et al. (2026), all areas r > 0.80",b0,0.00107352125164667,9.18425155163606e-05,0.00247982765103732,0.2214,420,400,22,added after the main results were seen; outside the false discovery rate family; intervals not adjusted for multiple testing.
+2,"Duan et al. (2026), all areas r > 0.80",b0_10,-4.07197815960454e-05,-0.000857634685861982,0.000719898001686764,0.2214,420,400,22,added after the main results were seen; outside the false discovery rate family; intervals not adjusted for multiple testing.
+2,"Duan et al. (2026), all areas r > 0.80",b10_100,-0.00107328960506411,-0.00194464925851105,-9.86457706954693e-06,0.2214,420,400,22,added after the main results were seen; outside the false discovery rate family; intervals not adjusted for multiple testing.
+2,"Duan et al. (2026), all areas r > 0.80",b100p,-0.000478394975800806,-0.00108805546343011,4.02034524365204e-05,0.2214,420,400,22,added after the main results were seen; outside the false discovery rate family; intervals not adjusted for multiple testing.

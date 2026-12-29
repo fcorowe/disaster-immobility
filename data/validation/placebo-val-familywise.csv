@@ -1,0 +1,10 @@
+setting,draws,holm_familywise_wcr,passes_size_criterion,holm_familywise_chi2
+main,1000,0.048 [0.036-0.063],TRUE,0.054 [0.042-0.070]
+treated masks,1000,0.052 [0.040-0.068],TRUE,0.054 [0.042-0.070]
+without BRA,1000,0.049 [0.037-0.064],TRUE,0.021 [0.014-0.032]
+without IDN,1000,0.048 [0.036-0.063],TRUE,0.094 [0.077-0.114]
+without PER,1000,0.053 [0.041-0.069],TRUE,0.057 [0.044-0.073]
+"rule padded, all stacks",1000,0.048 [0.036-0.063],TRUE,0.054 [0.042-0.070]
+"rule padded, common stacks",1000,0.048 [0.036-0.063],TRUE,0.054 [0.042-0.070]
+"rule unpadded, all stacks",1000,0.049 [0.037-0.064],TRUE,0.081 [0.066-0.100]
+"rule unpadded, common stacks",1000,0.052 [0.040-0.068],TRUE,0.086 [0.070-0.105]

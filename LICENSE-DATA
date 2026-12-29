@@ -1,0 +1,20 @@
+Licence for the tables in data/results/ and data/validation/
+
+Copyright (c) 2026 Francisco Rowe, Francisco Martínez and Carmen Cabrera
+
+These tables are licensed under the Creative Commons Attribution-NonCommercial 4.0
+International licence (CC BY-NC 4.0). You may share and adapt them for non-commercial
+purposes if you give appropriate credit, link to the licence and say if you made changes.
+
+Summary:    https://creativecommons.org/licenses/by-nc/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Material from others keeps its own terms:
+- data/basemap/natural-earth/ : Natural Earth, public domain.
+- GADM boundaries are not included. The identifiers in data/results/fig1-areas.csv follow
+  GADM 3.6. GADM's licence (https://gadm.org/license.html) allows academic and other
+  non-commercial use, and does not allow redistribution or commercial use without permission.
+- The tables summarise analyses of Meta's Movement Distribution Maps and of disaster records of
+  the Internal Displacement Monitoring Centre (CC BY-NC 4.0). Neither dataset is included.
+
+The code is licensed separately, under the MIT licence (LICENSE).

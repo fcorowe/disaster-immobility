@@ -1,0 +1,144 @@
+group,step,rule,records_events,places,countries
+all,0,export (all records),15150,15242,187
+all,0,records with a mapped location,14301,15242,176
+all,1,after: not a Local record,13918,14840,162
+all,2,after: not a core hazard,13914,14836,162
+all,3,after: not an eligible outcome,13914,14836,162
+all,4,after: no day date,10093,10631,155
+all,5,after: after the main window (Dec 2025),9964,10493,155
+all,6,after: location coarser than district,7245,7532,126
+all,7,after: settlement unit unverified,6878,7101,108
+all,8,after: unit identity uncertain,6858,7081,108
+all,9,after: coordinate is the parent's,6809,7032,108
+all,10,after: geocoder default coordinate,6780,7001,108
+all,11,after: no coordinate,6780,7001,108
+year 2022,0,export (all records),169,182,27
+year 2022,0,records with a mapped location,167,182,27
+year 2022,1,after: not a Local record,159,174,23
+year 2022,2,after: not a core hazard,159,174,23
+year 2022,3,after: not an eligible outcome,159,174,23
+year 2022,4,after: no day date,70,73,7
+year 2022,5,after: after the main window (Dec 2025),70,73,7
+year 2022,6,after: location coarser than district,52,52,5
+year 2022,7,after: settlement unit unverified,47,47,5
+year 2022,8,after: unit identity uncertain,47,47,5
+year 2022,9,after: coordinate is the parent's,47,47,5
+year 2022,10,after: geocoder default coordinate,47,47,5
+year 2022,11,after: no coordinate,47,47,5
+year 2023,0,export (all records),3573,3914,147
+year 2023,0,records with a mapped location,3494,3914,142
+year 2023,1,after: not a Local record,3337,3750,128
+year 2023,2,after: not a core hazard,3334,3747,128
+year 2023,3,after: not an eligible outcome,3334,3747,128
+year 2023,4,after: no day date,2086,2283,112
+year 2023,5,after: after the main window (Dec 2025),2086,2283,112
+year 2023,6,after: location coarser than district,1309,1404,95
+year 2023,7,after: settlement unit unverified,948,979,69
+year 2023,8,after: unit identity uncertain,928,959,69
+year 2023,9,after: coordinate is the parent's,925,956,69
+year 2023,10,after: geocoder default coordinate,899,928,69
+year 2023,11,after: no coordinate,899,928,69
+year 2024,0,export (all records),4610,4419,159
+year 2024,0,records with a mapped location,4123,4419,134
+year 2024,1,after: not a Local record,4025,4315,125
+year 2024,2,after: not a core hazard,4024,4314,125
+year 2024,3,after: not an eligible outcome,4024,4314,125
+year 2024,4,after: no day date,2342,2526,118
+year 2024,5,after: after the main window (Dec 2025),2342,2526,118
+year 2024,6,after: location coarser than district,1383,1487,77
+year 2024,7,after: settlement unit unverified,1383,1487,77
+year 2024,8,after: unit identity uncertain,1383,1487,77
+year 2024,9,after: coordinate is the parent's,1352,1456,77
+year 2024,10,after: geocoder default coordinate,1350,1454,77
+year 2024,11,after: no coordinate,1350,1454,77
+year 2025,0,export (all records),6798,6727,132
+year 2025,0,records with a mapped location,6517,6727,120
+year 2025,1,after: not a Local record,6397,6601,109
+year 2025,2,after: not a core hazard,6397,6601,109
+year 2025,3,after: not an eligible outcome,6397,6601,109
+year 2025,4,after: no day date,5595,5749,103
+year 2025,5,after: after the main window (Dec 2025),5466,5611,102
+year 2025,6,after: location coarser than district,4501,4589,73
+year 2025,7,after: settlement unit unverified,4500,4588,72
+year 2025,8,after: unit identity uncertain,4500,4588,72
+year 2025,9,after: coordinate is the parent's,4485,4573,70
+year 2025,10,after: geocoder default coordinate,4484,4572,70
+year 2025,11,after: no coordinate,4484,4572,70
+hazard Extreme temperature,0,export (all records),88,100,15
+hazard Extreme temperature,0,records with a mapped location,88,100,15
+hazard Extreme temperature,1,after: not a Local record,79,91,14
+hazard Extreme temperature,2,after: not a core hazard,79,91,14
+hazard Extreme temperature,3,after: not an eligible outcome,79,91,14
+hazard Extreme temperature,4,after: no day date,19,25,9
+hazard Extreme temperature,5,after: after the main window (Dec 2025),19,25,9
+hazard Extreme temperature,6,after: location coarser than district,13,17,7
+hazard Extreme temperature,7,after: settlement unit unverified,11,11,5
+hazard Extreme temperature,8,after: unit identity uncertain,11,11,5
+hazard Extreme temperature,9,after: coordinate is the parent's,11,11,5
+hazard Extreme temperature,10,after: geocoder default coordinate,11,11,5
+hazard Extreme temperature,11,after: no coordinate,11,11,5
+hazard Flood,0,export (all records),8998,9113,149
+hazard Flood,0,records with a mapped location,8610,9113,141
+hazard Flood,1,after: not a Local record,8450,8936,138
+hazard Flood,2,after: not a core hazard,8450,8936,138
+hazard Flood,3,after: not an eligible outcome,8450,8936,138
+hazard Flood,4,after: no day date,6256,6537,123
+hazard Flood,5,after: after the main window (Dec 2025),6207,6482,123
+hazard Flood,6,after: location coarser than district,4524,4673,96
+hazard Flood,7,after: settlement unit unverified,4344,4467,82
+hazard Flood,8,after: unit identity uncertain,4334,4457,82
+hazard Flood,9,after: coordinate is the parent's,4323,4446,82
+hazard Flood,10,after: geocoder default coordinate,4308,4431,82
+hazard Flood,11,after: no coordinate,4308,4431,82
+hazard Mass movement,0,export (all records),879,854,69
+hazard Mass movement,0,records with a mapped location,806,854,65
+hazard Mass movement,1,after: not a Local record,804,852,65
+hazard Mass movement,2,after: not a core hazard,804,852,65
+hazard Mass movement,3,after: not an eligible outcome,804,852,65
+hazard Mass movement,4,after: no day date,597,622,61
+hazard Mass movement,5,after: after the main window (Dec 2025),591,616,61
+hazard Mass movement,6,after: location coarser than district,402,419,45
+hazard Mass movement,7,after: settlement unit unverified,365,378,40
+hazard Mass movement,8,after: unit identity uncertain,363,376,40
+hazard Mass movement,9,after: coordinate is the parent's,360,373,39
+hazard Mass movement,10,after: geocoder default coordinate,357,370,39
+hazard Mass movement,11,after: no coordinate,357,370,39
+hazard Storm,0,export (all records),3981,4065,139
+hazard Storm,0,records with a mapped location,3781,4065,128
+hazard Storm,1,after: not a Local record,3580,3862,110
+hazard Storm,2,after: not a core hazard,3580,3862,110
+hazard Storm,3,after: not an eligible outcome,3580,3862,110
+hazard Storm,4,after: no day date,2489,2641,100
+hazard Storm,5,after: after the main window (Dec 2025),2419,2568,100
+hazard Storm,6,after: location coarser than district,1806,1869,71
+hazard Storm,7,after: settlement unit unverified,1724,1773,60
+hazard Storm,8,after: unit identity uncertain,1718,1767,60
+hazard Storm,9,after: coordinate is the parent's,1713,1762,59
+hazard Storm,10,after: geocoder default coordinate,1702,1750,59
+hazard Storm,11,after: no coordinate,1702,1750,59
+hazard Wave action,0,export (all records),8,4,6
+hazard Wave action,0,records with a mapped location,4,4,3
+hazard Wave action,1,after: not a Local record,4,4,3
+hazard Wave action,2,after: not a core hazard,0,0,0
+hazard Wave action,3,after: not an eligible outcome,0,0,0
+hazard Wave action,4,after: no day date,0,0,0
+hazard Wave action,5,after: after the main window (Dec 2025),0,0,0
+hazard Wave action,6,after: location coarser than district,0,0,0
+hazard Wave action,7,after: settlement unit unverified,0,0,0
+hazard Wave action,8,after: unit identity uncertain,0,0,0
+hazard Wave action,9,after: coordinate is the parent's,0,0,0
+hazard Wave action,10,after: geocoder default coordinate,0,0,0
+hazard Wave action,11,after: no coordinate,0,0,0
+hazard Wildfire,0,export (all records),1196,1106,72
+hazard Wildfire,0,records with a mapped location,1012,1106,64
+hazard Wildfire,1,after: not a Local record,1001,1095,62
+hazard Wildfire,2,after: not a core hazard,1001,1095,62
+hazard Wildfire,3,after: not an eligible outcome,1001,1095,62
+hazard Wildfire,4,after: no day date,732,806,57
+hazard Wildfire,5,after: after the main window (Dec 2025),728,802,57
+hazard Wildfire,6,after: location coarser than district,500,554,46
+hazard Wildfire,7,after: settlement unit unverified,434,472,40
+hazard Wildfire,8,after: unit identity uncertain,432,470,40
+hazard Wildfire,9,after: coordinate is the parent's,402,440,39
+hazard Wildfire,10,after: geocoder default coordinate,402,439,39
+hazard Wildfire,11,after: no coordinate,402,439,39

@@ -1,0 +1,24 @@
+variable,level,role,meaning
+export_primary_rdi,event (100 km footprint),moderator,"GRDI relative deprivation, population-weighted (0-100)"
+export_primary_hc_share60,event (100 km footprint),moderator,population share BEYOND 60 min of healthcare (%)
+export_primary_edu_index,event (100 km footprint),moderator,"GDL education index, year before the event"
+export_primary_per_young,event (100 km footprint),moderator,% under 15
+export_primary_per_old,event (100 km footprint),moderator,% 65 or over
+export_primary_urban,event (100 km footprint),moderator,% urban (GHS-SMOD)
+export_primary_rural,event (100 km footprint),moderator,% rural (GHS-SMOD)
+area_drought_share_spei06,area (Meta polygon),moderator,"share of the polygon with SPEI-6 <= -1, month before day 0"
+area_healthcare_within60,area (Meta polygon),moderator,population share WITHIN 60 min of healthcare (0-1); reverse of hc_share60
+area_grdi,area (Meta polygon),moderator,GRDI area mean (0-100)
+area_urban_share,area (Meta polygon),moderator,urban share (0-1)
+area_rural_share,area (Meta polygon),moderator,rural share (0-1)
+area_young_share,area (Meta polygon),moderator,share under 15 (0-1)
+area_old_share,area (Meta polygon),moderator,share 65 or over (0-1)
+area_education_index,area (Meta polygon),moderator,GDL education index (2025 held at 2023)
+area_population,area (Meta polygon),moderator,population (event year; weights)
+area_spei06_mean_capped3,area (Meta polygon),drought robustness,SPEI-6 area mean capped at +-3
+area_drought_share_spei03,area (Meta polygon),drought robustness,share with SPEI-3 <= -1
+area_drought_share_spei12,area (Meta polygon),drought robustness,share with SPEI-12 <= -1
+area_spei_centroid_fallback,area (Meta polygon),flag,drought from the centroid cell (share 0 or 1 by construction): flagged in all models; excluded in a robustness run
+area_spei06_normality_failed_gt50,area (Meta polygon),flag,more than half the valid SPEI-6 area fails the normality test: excluded in a robustness run
+area_education_hold_2023,area (Meta polygon),flag,education held at 2023 (2025 events)
+export_primary_education_hold_2023,event (100 km footprint),flag,event-level education held at 2023

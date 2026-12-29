@@ -1,0 +1,10 @@
+step,records,event_polygons,countries,control_polygon_stacks,controls_per_stack_median_iqr,stacks_lt5_controls,displacement
+main sample (rule i),3268,3414,84,1734930,110 [12-988],603,4302065
+after homonym adjudication (rule i),3240,3386,84,1731222,110 [12-1041],601,4238000
+after whole-month dates (rule i),3232,3378,84,1713260,110 [12-1041],601,4209600
+"main: + (ii) cyclone and (iii) province, padded 56/70",3201,3336,83,1501910,74 [13-858],608,4198476
+"sensitivity: + (ii) and (iii), unpadded",3211,3349,84,1601040,94 [13-963],594,4204478
+"main, without unresolved homonyms (none remain)",3201,3336,83,1501910,74 [13-858],608,4198476
+main without spans of 28+ days (sensitivity),3186,3320,83,1484470,73.5 [12.25-847],608,4125769
+wider register: every whole-month export location until its end date (sensitivity),3173,3308,83,1490165,79 [14-840],580,4196486
+main without recurrence possible but not certain (recurrence sensitivity),3188,3323,83,1494600,75.5 [13-858],604,4186844

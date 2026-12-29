@@ -1,0 +1,4 @@
+step,event_polygons,events,countries
+"treated (main bridge, exact-dated)",6717,6536,97
+reporting threshold met,6331,6162,96
+main sample (threshold + >= 1 clean control),3414,3268,84

@@ -1,0 +1,97 @@
+tier,check,variable,window,band,est,p,n,G,inference_note
+Tier 1,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b0,0.000580008249581597,0.0735,3278,83,
+Tier 1,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b0_10,6.45456846412884e-06,0.9755,3278,83,
+Tier 1,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b10_100,-0.000356503976737245,0.2133,3278,83,
+Tier 1,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b100p,-6.78920945677955e-05,0.4062,3278,83,
+Tier 1,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b0,0.000462421198127734,0.0438,3291,82,
+Tier 1,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b0_10,3.32681732158428e-06,0.98,3291,82,
+Tier 1,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b10_100,-0.000369407752176623,0.0412,3291,82,
+Tier 1,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b100p,-0.000168072851684634,0.0395,3291,82,
+Tier 1,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b0,-0.000437571988606082,0.1895,3278,83,
+Tier 1,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b0_10,-0.000145133408727285,0.5245,3278,83,
+Tier 1,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b10_100,0.000272755812266837,0.2762,3278,83,
+Tier 1,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b100p,7.96274781925763e-05,0.3679,3278,83,
+Tier 1,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b0,-0.000313362208811539,0.1532,3291,82,
+Tier 1,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b0_10,-2.51274159572399e-05,0.8216,3291,82,
+Tier 1,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b10_100,0.000219526841158784,0.0559,3291,82,
+Tier 1,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b100p,0.000208854023314263,0.0314,3291,82,
+Tier 1,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b0,0.000580456704945661,0.0739,3253,83,
+Tier 1,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b0_10,1.2433296793561e-05,0.9519,3253,83,
+Tier 1,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b10_100,-0.00035473924123128,0.2137,3253,83,
+Tier 1,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b100p,-7.02504793888175e-05,0.3938,3253,83,
+Tier 1,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b0,0.000465847215294357,0.0455,3266,82,
+Tier 1,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b0_10,6.48583026752281e-06,0.9616,3266,82,
+Tier 1,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b10_100,-0.000372791764553393,0.0411,3266,82,
+Tier 1,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b100p,-0.000168753064325545,0.0398,3266,82,
+Tier 1,without centroid-fallback areas,area_drought_share_spei06,w1,b0,0.000664117902761913,0.0385,2693,77,
+Tier 1,without centroid-fallback areas,area_drought_share_spei06,w1,b0_10,-9.40981631206533e-05,0.6843,2693,77,
+Tier 1,without centroid-fallback areas,area_drought_share_spei06,w1,b10_100,-0.000230501327140071,0.2362,2693,77,
+Tier 1,without centroid-fallback areas,area_drought_share_spei06,w1,b100p,-5.02853622309725e-05,0.6389,2693,77,
+Tier 1,without centroid-fallback areas,area_drought_share_spei06,w2,b0,0.000582988542687295,0.0237,2705,76,
+Tier 1,without centroid-fallback areas,area_drought_share_spei06,w2,b0_10,-0.00012882773709643,0.4087,2705,76,
+Tier 1,without centroid-fallback areas,area_drought_share_spei06,w2,b10_100,-0.000317648935536445,0.0662,2705,76,
+Tier 1,without centroid-fallback areas,area_drought_share_spei06,w2,b100p,-0.000187237616942912,0.0895,2705,76,
+Tier 2a,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b0,0.000312182821738619,0.6096,5722,29,
+Tier 2a,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b0_10,-0.000453870003253133,0.2858,5722,29,
+Tier 2a,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b10_100,0.000287668066013156,0.7609,5722,29,
+Tier 2a,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b100p,-6.07919515336253e-05,0.3191,5722,29,
+Tier 2a,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b0,0.000244896439541066,0.5209,5701,29,
+Tier 2a,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b0_10,1.22360977674958e-05,0.9474,5701,29,
+Tier 2a,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b10_100,-0.000220137516187213,0.1375,5701,29,
+Tier 2a,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b100p,-8.85899227566754e-05,0.4304,5701,29,
+Tier 2a,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b0,-0.00020230206038752,0.8839,5722,29,
+Tier 2a,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b0_10,1.27267478365705e-05,0.9633,5722,29,
+Tier 2a,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b10_100,2.51778852089572e-05,0.9547,5722,29,
+Tier 2a,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b100p,0.000131633885453903,0.0762,5722,29,
+Tier 2a,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b0,-0.000720383559223087,0.1626,5701,29,
+Tier 2a,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b0_10,0.000247491669260651,0.5999,5701,29,
+Tier 2a,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b10_100,0.000337093594760439,0.1102,5701,29,
+Tier 2a,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b100p,5.47993378714855e-06,0.9605,5701,29,
+Tier 2a,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b0,0.000312664745830227,0.6207,5651,28,
+Tier 2a,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b0_10,-0.000466599756955102,0.2869,5651,28,
+Tier 2a,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b10_100,0.000289684890432651,0.7528,5651,28,
+Tier 2a,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b100p,-5.14861074631063e-05,0.3857,5651,28,
+Tier 2a,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b0,0.000240602941305464,0.5659,5630,28,
+Tier 2a,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b0_10,5.3302130931075e-05,0.8505,5630,28,
+Tier 2a,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b10_100,-0.000229652692594055,0.1274,5630,28,
+Tier 2a,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b100p,-6.97160268865964e-05,0.556,5630,28,
+Tier 2a,without centroid-fallback areas,area_drought_share_spei06,w1,b0,6.91942843376276e-06,0.9879,3204,26,
+Tier 2a,without centroid-fallback areas,area_drought_share_spei06,w1,b0_10,-0.000736803162848315,0.1774,3204,26,
+Tier 2a,without centroid-fallback areas,area_drought_share_spei06,w1,b10_100,0.000569695577626253,0.778,3204,26,
+Tier 2a,without centroid-fallback areas,area_drought_share_spei06,w1,b100p,-5.74171408371735e-05,0.4849,3204,26,
+Tier 2a,without centroid-fallback areas,area_drought_share_spei06,w2,b0,0.000147677262926315,0.6368,3180,26,
+Tier 2a,without centroid-fallback areas,area_drought_share_spei06,w2,b0_10,0.000199295671144843,0.3661,3180,26,
+Tier 2a,without centroid-fallback areas,area_drought_share_spei06,w2,b10_100,-0.000208287827142357,0.2007,3180,26,
+Tier 2a,without centroid-fallback areas,area_drought_share_spei06,w2,b100p,-0.000134580685979265,0.4516,3180,26,
+Tier 2b,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b0,0.00023409977372373,0.1597,54564,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b0_10,-6.14164378555496e-05,0.6449,54564,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b10_100,-0.00010799742109292,0.5076,54564,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w1,b100p,-1.27720746766894e-05,0.755,54564,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b0,-7.31286142922678e-05,0.6841,54806,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b0_10,1.37768630256356e-05,0.8683,54806,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b10_100,6.21484246582149e-05,0.7709,54806,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,main: share of the polygon with SPEI-6 <= -1 (fallback flag in the model),area_drought_share_spei06,w2,b100p,4.24194425894054e-05,0.4373,54806,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b0,-0.000413675352931875,0.0426,54564,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b0_10,9.47068441921864e-05,0.5943,54564,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b10_100,0.000251793132158634,0.0981,54564,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w1,b100p,2.47287842070595e-05,0.7129,54564,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b0,0.000118372208827813,0.787,54806,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b0_10,-3.88762022466348e-05,0.6871,54806,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b10_100,-6.58966508156618e-05,0.8337,54806,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,SPEI-6 area mean capped at +-3 (fallback flag in the model),area_spei06_mean_capped3,w2,b100p,-4.53820890955721e-05,0.4702,54806,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b0,0.000229668172647618,0.1699,54089,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b0_10,-4.77940369220545e-05,0.7277,54089,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b10_100,-0.000114834702519097,0.4802,54089,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w1,b100p,-1.59364527307989e-05,0.6932,54089,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b0,-7.86219961552112e-05,0.6585,54328,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b0_10,2.03776724584829e-05,0.8038,54328,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b10_100,5.96074175607829e-05,0.7854,54328,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without area-months where > 50% of the valid area fails normality,area_drought_share_spei06,w2,b100p,4.20645523884416e-05,0.4452,54328,98,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without centroid-fallback areas,area_drought_share_spei06,w1,b0,0.000309140000664563,0.0801,40272,97,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without centroid-fallback areas,area_drought_share_spei06,w1,b0_10,-0.000159185483375839,0.1174,40272,97,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without centroid-fallback areas,area_drought_share_spei06,w1,b10_100,-9.46123535142706e-05,0.3778,40272,97,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without centroid-fallback areas,area_drought_share_spei06,w1,b100p,1.20040191735965e-05,0.8216,40272,97,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without centroid-fallback areas,area_drought_share_spei06,w2,b0,-3.17181682994173e-05,0.7022,40509,97,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without centroid-fallback areas,area_drought_share_spei06,w2,b0_10,2.72692995636135e-05,0.7808,40509,97,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without centroid-fallback areas,area_drought_share_spei06,w2,b10_100,1.2684514337586e-05,0.9542,40509,97,did not meet the placebo criterion in weeks 2-3; indicative only
+Tier 2b,without centroid-fallback areas,area_drought_share_spei06,w2,b100p,2.09678974874323e-05,0.7362,40509,97,did not meet the placebo criterion in weeks 2-3; indicative only

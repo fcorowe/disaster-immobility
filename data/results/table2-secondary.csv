@@ -1,0 +1,14 @@
+family,test,model,window,band,est,lo,hi,p,p_holm,n,G,p_storm_linked,G_storm_linked,inference_note
+(a) compounding,R1,"recurrence x window, with hazard",w1,b0,0.00018739334163971,-0.00229294098270696,0.00240597143377684,0.9627,1,3280,83,,,
+(a) compounding,R2,"recurrence x window, with hazard",w1,b100p,-2.67012925521494e-05,-0.000313358562093926,0.000252189297873127,0.8107,1,3280,83,,,
+"(a) compounding, beside the family",joint recurrence test (3 bands),"recurrence x window, with hazard",w1,joint,,,,0.5724,,3280,83,,,
+cyclone-wind sample; met the placebo criterion,Tier 2a joint shift,"Equation (1), country WCR",w1,joint,,,,0.004,0.008,5845,32,0.0804,14,
+cyclone-wind sample; met the placebo criterion,Tier 2a joint shift,"Equation (1), country WCR",w2,joint,,,,0.1554,0.1554,5825,32,0.0656,14,
+province sample; did not meet the placebo criterion in weeks 2-3; indicative only,Tier 2b joint shift,"Equation (1), country WCR",w1,joint,,,,,,54748,99,,,did not meet the placebo criterion in weeks 2-3; indicative only
+province sample; did not meet the placebo criterion in weeks 2-3; indicative only,Tier 2b joint shift,"Equation (1), country WCR",w2,joint,,,,,,54994,99,,,did not meet the placebo criterion in weeks 2-3; indicative only
+secondary outcome,Tier 1 polygon reported on this day,Equation (1) on reporting,w1,reported,1.94089247941347e-06,-0.000269857039503082,0.000391365428974309,0.9914,,3336,83,,,
+secondary outcome,Tier 1 polygon reported on this day,Equation (1) on reporting,w2,reported,0.000176759764105491,-9.90730520372794e-05,0.000672031545882644,0.2768,,3336,83,,,
+secondary outcome,Tier 2a polygon reported on this day,Equation (1) on reporting,w1,reported,-0.0016574543182769,-0.00463730881438185,0.000787836643446394,0.2524,,5853,32,,,
+secondary outcome,Tier 2a polygon reported on this day,Equation (1) on reporting,w2,reported,-0.000344620418003153,-0.000909573408746461,0.00045999081712203,0.4948,,5853,32,,,
+secondary outcome,Tier 2b polygon reported on this day,Equation (1) on reporting,w1,reported,6.10774948045512e-05,-0.000112356964381326,0.000291473814707068,0.5333,,55590,99,,,did not meet the placebo criterion in weeks 2-3; indicative only
+secondary outcome,Tier 2b polygon reported on this day,Equation (1) on reporting,w2,reported,-8.63278013476046e-05,-0.000312117487514528,9.89980226820558e-05,0.3961,,55590,99,,,did not meet the placebo criterion in weeks 2-3; indicative only
